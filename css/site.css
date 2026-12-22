@@ -155,3 +155,21 @@ input,select{min-height:46px;padding:8px 12px;border:1.5px solid #7d919e;border-
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.card:hover .pic img{transform:none}}
 @media print{.proto,.site,.sticky,.foot{display:none}}
+/* front C: short layout */
+.split-hero{display:grid;grid-template-columns:minmax(0,1fr) 42%;min-height:330px;border-bottom:1px solid var(--line)}
+.split-hero .say{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:36px clamp(24px,4vw,56px) 36px max(var(--pad),calc((100%/.58 - 1280px)/2 + var(--pad)))}
+.split-hero h1{font-size:clamp(31px,3.5vw,46px)}.split-hero h1 em{font-style:normal;color:var(--teal)}.split-hero p{font-size:19px;color:var(--muted);max-width:52ch}
+.split-hero .shot{position:relative}.split-hero .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 50%}
+.glance{padding-top:32px}.glance .head{margin-bottom:16px}
+.trio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) minmax(0,3.4fr);gap:var(--gap)}
+.trio .pic{aspect-ratio:auto;height:214px}.trio .lead-card{border:2px solid var(--navy)}.trio .lead-card h3{font-size:23px;line-height:1.2}
+.glance .method{margin:12px 0 0;max-width:none}
+.tabs.quiet{margin-top:34px;border-bottom:1px solid #9fb3be}.tabs.quiet button{border-bottom:4px solid transparent}.tabs.quiet button[aria-selected=true]{background:var(--wash);color:var(--navy);border-bottom-color:var(--teal)}
+.glance .tabpanel{padding-top:10px}
+.llist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px)}.llist li{padding:10px 0;border-bottom:1px solid var(--line)}.llist a{display:block;font-weight:620;text-decoration:none;line-height:1.35}.llist a:hover{text-decoration:underline}.llist span{display:block;font-size:14.5px;color:var(--muted);margin-top:2px}
+.front-c .regions{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.rshort{margin-top:14px}.rshort li{border-top:1px solid #c4d3da;padding:9px 10px 9px 0}.rshort li.on{background:#fff}.rshort p{font-size:15.5px;color:var(--muted);line-height:1.4}.rshort h3 a{color:var(--navy)}
+.front-c .usmap .rest{fill:#d3dfe5}.front-c .usmap text{stroke:var(--wash)}
+.doors{margin-top:44px}.pdoor{position:relative;min-height:210px;border-radius:var(--r);overflow:hidden;display:flex;align-items:flex-end;color:#fff;background:var(--navy)}.pdoor img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}.pdoor:hover img{transform:scale(1.03)}.pdoor::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgb(7 32 51/.92),rgb(7 32 51/.72) 45%,rgb(7 32 51/.12))}.pdoor div{position:relative;z-index:2;padding:20px 22px}.pdoor h3{font-size:25px;color:#fff}.pdoor h3 a{color:#fff;text-decoration:none}.pdoor h3 a::after{content:"";position:absolute;inset:-300px 0 0}.pdoor:hover h3 a{text-decoration:underline}.pdoor:focus-within{outline:3px solid #f2a600;outline-offset:2px}.pdoor p{font-size:16px;line-height:1.4}
+.newest{grid-column:1/-1;flex-direction:row}.newest .pic{flex:0 0 58%}
+@media(max-width:1040px){.split-hero{grid-template-columns:minmax(0,1fr) 36%}.front-c .regions{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:1fr 1fr}.trio>:last-child{grid-column:1/-1;flex-direction:row}.trio>:last-child .pic{flex:0 0 38%;height:150px}}
+@media(max-width:700px){.split-hero{display:block;min-height:0}.split-hero .say{padding:22px var(--pad) 20px;gap:10px}.split-hero h1{font-size:29px}.split-hero p{font-size:16.5px}.split-hero .shot{height:120px}.glance{padding-top:22px}.trio{grid-template-columns:minmax(0,1fr);gap:14px}.trio .pic{height:168px}.trio .lead-card h3{font-size:21px}.trio>:last-child .pic{height:auto}.llist{grid-template-columns:minmax(0,1fr)}.front-c .steps p{display:none}.front-c .steps{gap:0}.front-c .steps li{min-height:54px;padding-top:7px}.front-c .steps li:not(:last-child)::after{bottom:0}.doors{gap:12px;margin-top:26px}.pdoor{min-height:120px}.newest{flex-direction:column}}
