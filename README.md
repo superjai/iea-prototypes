@@ -13,6 +13,7 @@ Double-click `index.html`, or open any page directly. Nothing needs to be instal
 | Front page, Layout A | `front-a.html` |
 | Front page, Layout B | `front-b.html` |
 | Front page, Layout C | `front-c.html` |
+| Front page, Layout D (top of A, bottom of C) | `front-d.html` |
 | California Current, Layout A | `california-current-a.html` |
 | California Current, Layout B | `california-current-b.html` |
 
@@ -22,7 +23,7 @@ Double-click `index.html`, or open any page directly. Nothing needs to be instal
 - `js/site.js`: menus, tabs, filters and the region switcher.
 - `js/charts.js`: draws the indicator charts.
 - `js/data.js`: the chart data.
-- The header and footer are repeated in each page, so change them in all five.
+- The header and footer are repeated in each page, so change them in all six.
 
 ## Data and images
 
